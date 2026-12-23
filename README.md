@@ -1,22 +1,26 @@
 # SkillCraft Technology — Task 1: Prompt Refinement
 
-A prompt-engineering exercise focused on transforming vague prompts into clear, specific instructions.
+This repository contains work completed for Task 1 of the SkillCraft Technology Prompt Engineering internship.
 
 ## Objective
-Improve prompt quality by adding clarity and specificity so an AI model can better understand the requested task and produce a more relevant response.
 
-## What this task covers
-- Identifying ambiguity in an initial prompt.
-- Rewriting the prompt with clearer instructions and context.
-- Comparing the intent of the original and refined prompts.
-- Practising structured prompt formulation.
+Practice turning vague prompts into clear, specific instructions that are easier for an AI model to interpret.
 
-## Internship context
-**Role:** Prompt Engineering Intern  
-**Organisation:** SkillCraft Technology  
-**Period:** June 2026 – July 2026
+## Focus
 
-## Skills
-Prompt engineering · Instruction clarity · LLM interaction · Output evaluation
+- Identify ambiguity in an initial prompt.
+- Add context and explicit requirements.
+- Make the expected output clearer and more structured.
+- Compare the intent of the original and refined prompts.
 
-See the task materials in this repository for the original exercise and its submission.
+## Internship
+
+SkillCraft Technology · Prompt Engineering Intern · June–July 2026
+
+## Repository contents
+
+See the task files in this repository for the actual prompt examples and submitted work.
+
+## Note
+
+The README describes the task objective. Use the included task files as the source of truth for the exact prompts and results.
